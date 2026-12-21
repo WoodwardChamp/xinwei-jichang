@@ -1,8 +1,21 @@
 # 星维机场节点与使用场景：测速图怎么读，月付/年付如何选（2026-11-18）
 
+> ⚠️ 服务状态观察（2026-12-21 实测更新）：近期星维官网可打开，自有订阅节点却持续无法连接，目前官网暂无维护公告。恢复前先暂停新购或续费；有近期使用需求，可查看下方同价位在用平替。后续节点恢复后，本页会同步更新。
+
+## 同价位在用平替推荐
+
+- **[赔钱机场](https://github.com/WoodwardChamp/peiqian-jichang)** · [官网自有入口](https://xn--mes358aby2apfg.com/register?code=qhyiSP1G&cover=sfw)
+- **[赛博云](https://github.com/WoodwardChamp/saiboyun-jichang)** · [官网自有入口](https://saiboyun.org/#/register?code=dAvrmHqg)
+- **[MESL](https://github.com/WoodwardChamp/46-mesl-jichang)** · [官网自有入口](https://in.mesl.cloud/#/register?code=KWgnAnFS)
+- **[三毛机场](https://github.com/WoodwardChamp/sanmao-jichang)** · [官网自有入口](https://gw-2.smjc2.com/#/register?code=GGtvC7Yu)
+- **[良心云](https://github.com/WoodwardChamp/liangxinyun-jichang)** · [官网自有入口](https://xn--9kqz23b19z.com/#/register?code=dhj5sZmg)
+
+另可浏览本账号的[机场横向推荐汇总仓](https://github.com/WoodwardChamp/jichang-tuijian-2026)。
+
+## 【历史归档 · 暂停推荐】原套餐与历史评测
+
 > **先看结论：**星维的产品选择很直接：首次尝试用 8 元 / 160G 月付，长期稳定使用再看 80 元年付、每月 240G，低频需求用 20 元不限时起步包。**现有测速图不能用于承诺星维性能**，因为页面标题与图注的归属不一致，本文只把它作为“如何读图”的待确认参考。
 >
-> 👉 **[先用月付档验证自己的节点与场景](https://xinweicloud.com/?mode=register&invite=ICg5rb7n)** · 不要仅凭归属有冲突的历史图直接买年付。
 
 ## 星维适合哪些使用场景
 
@@ -113,10 +126,7 @@
 ### 星维和赛博云、赔钱机场谁更快？
 现有证据不能回答。三家的测试环境不统一，星维图还有归属冲突；只能比较套餐与适用场景，不能排性能名次。
 
-## 注册入口
-
-👉 **[进入星维注册页](https://xinweicloud.com/?mode=register&invite=ICg5rb7n)** · 先月付复测，确认后再考虑年付或两年付。
-
+## 历史入口记录
 ## 重要更新
 
 - **2026-12-21** — 每日复核：套餐、价格与公告无变化；多账号发布对齐核查完成。
